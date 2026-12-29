@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#05070f">
+  <title>第七次作业 · 沙包里的求助</title>
+  <meta name="description" content="你收到沈老师发来的第七次作业，用「沙包」搜答案，它却总给你看同一封求助信。交互式叙事解谜 H5。">
+  <meta name="keywords" content="第七次作业,沙包里的求助,交互式叙事,网页解谜,解谜游戏,悬疑推理,H5游戏,校园推理,多结局">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="第七次作业 · 沙包里的求助">
+  <meta property="og:description" content="交互式叙事解谜 H5，约 25–35 分钟，多结局。">
+  <meta property="og:image" content="https://ao511.github.io/shabao-help/media/title.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1222'/%3E%3Cpath d='M20 24c0-6 5-10 12-10s12 4 12 10c0 3-2 5-4 7l4 13c1 5-4 10-12 10s-13-5-12-10l4-13c-2-2-4-4-4-7z' fill='%23ff8a4c'/%3E%3Ccircle cx='26' cy='35' r='2.5' fill='%23241a12'/%3E%3Ccircle cx='38' cy='35' r='2.5' fill='%23241a12'/%3E%3Cpath d='M28 41c2 2 6 2 8 0' stroke='%23241a12' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/story.css">
+  <link rel="canonical" href="https://ao511.github.io/shabao-help/">
+  <meta property="og:url" content="https://ao511.github.io/shabao-help/">
+</head>
+<body class="title-screen">
+  <div class="t-bg" aria-hidden="true">
+    <div class="t-sky"></div>
+    <div class="t-rain"></div>
+    <div class="t-glow t-glow-1"></div>
+    <div class="t-glow t-glow-2"></div>
+    <div class="t-07">07</div>
+    <div class="t-desk"></div>
+    <div class="t-vignette"></div>
+  </div>
+
+  <main class="title-wrap">
+    <div class="title-top">
+      <span class="title-kicker">交互式叙事 · 网页解谜</span>
+      <span class="title-top-right">江州大学 · 23:47</span>
+    </div>
+
+    <div class="title-center">
+      <div class="title-block">
+        <h1 class="title-main" aria-label="第七次作业"><span style="--i:0">第</span><span style="--i:1">七</span><span style="--i:2">次</span><span style="--i:3">作</span><span style="--i:4">业</span></h1>
+        <div class="title-side" aria-hidden="true"><span>沙</span><span>包</span><span>里</span><span>的</span><span>求</span><span>助</span></div>
+      </div>
+      <p class="title-synopsis">你收到沈老师发来的第七次作业。<br>用「沙包」搜答案，它却总给你看同一封求助信。</p>
+      <nav class="title-menu" aria-label="主菜单">
+        <button class="menu-item" id="menuStart" data-action="start-game" type="button">
+          <span class="menu-label">开始游戏</span>
+          <span class="menu-sub">清空进度，从 23:47 的一封邮件开始</span>
+        </button>
+        <button class="menu-item" id="menuContinue" data-action="continue-game" type="button" disabled>
+          <span class="menu-label">继续游戏</span>
+          <span class="menu-sub" id="continueSub">暂无存档</span>
+        </button>
+        <button class="menu-item" id="menuQuit" data-action="quit-game" type="button">
+          <span class="menu-label">关闭游戏</span>
+          <span class="menu-sub">离开这张书桌</span>
+        </button>
+      </nav>
+    </div>
+
+    <footer class="title-foot">故事纯属虚构 · 约 25 分钟 · 多结局 · 建议在安静处游玩</footer>
+  </main>
+
+  <div class="title-overlay" id="titleOverlay" hidden></div>
+  <script src="js/story.js"></script>
+</body>
+</html>

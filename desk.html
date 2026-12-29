@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#08111f">
+  <title>第七次作业 · StudyDesk 桌面调查</title>
+  <meta name="description" content="伪 Windows 桌面解谜：StudyDesk、沙包 AI、教学文件与教师工作台。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1222'/%3E%3Cpath d='M16 16h14v14H16zM34 16h14v14H34zM16 34h14v14H16zM34 34h14v14H34z' fill='%234da3ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/wx.css">
+  <link rel="stylesheet" href="css/win.css">
+  <link rel="stylesheet" href="css/puzzles.css">
+  <meta name="description" content="《第七次作业 · 沙包里的求助》StudyDesk 伪 Windows 桌面：邮箱、作业文件、沙包 AI、寻迹浏览器、伪信、调查笔记。交互式叙事解谜网页游戏。">
+  <meta name="keywords" content="第七次作业,沙包里的求助,StudyDesk,伪桌面,伪Windows,网页解谜,交互叙事">
+  <link rel="canonical" href="https://ao511.github.io/shabao-help/desk.html">
+  <meta property="og:title" content="第七次作业 · 沙包里的求助 — StudyDesk">
+  <meta property="og:url" content="https://ao511.github.io/shabao-help/desk.html">
+  <meta property="og:image" content="https://ao511.github.io/shabao-help/media/desk.png">
+</head>
+<body class="desk-body">
+  <div id="desktop" class="desktop" data-app="desktop">
+    <div class="wallpaper win-wall" aria-hidden="true">
+      <div class="win-bloom"><i></i><i></i><i></i><i></i></div>
+      <div class="win-rain"></div>
+      <div class="win-noise"></div>
+    </div>
+
+    <div class="desk-icons" id="deskIcons" aria-label="桌面图标"></div>
+    <aside class="desk-note" id="deskNote" aria-label="当前目标">
+      <div class="dn-head"><span>今日待办</span><i>StudyDesk</i></div>
+      <b id="deskGoal">看看收件箱里那封邮件</b>
+      <small>双击 / 轻点图标打开应用 · 窗口右上角 × 关闭</small>
+    </aside>
+
+    <main class="stage">
+      <section class="window" id="window" aria-live="polite">
+        <div class="winbar">
+          <div class="win-left">
+            <span class="win-ico" id="winAppIco"></span>
+            <span class="win-title" id="winTitle">StudyDesk</span>
+            <span class="win-meta" id="winMeta">桌面</span>
+          </div>
+          <div class="win-controls" aria-label="窗口控制">
+            <button class="wc" type="button" data-action="win-min" aria-label="最小化" title="最小化">─</button>
+            <button class="wc" type="button" data-action="win-max" aria-label="最大化" title="最大化">□</button>
+            <button class="wc close" type="button" data-action="win-close" aria-label="关闭" title="关闭">✕</button>
+          </div>
+        </div>
+        <div class="goal-bar" id="goalBar"></div>
+        <div class="winbody" id="winbody"></div>
+      </section>
+    </main>
+
+    <nav class="dock" id="dock" aria-label="Windows 任务栏"></nav>
+    <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+    <div class="modal-root" id="modalRoot" hidden></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
